@@ -1,3 +1,12 @@
+## Notatki z artykułów
+- "IAF as a trait-like marker and P300 as a task-based measure of attention and processing speed"
+- "IAF reflects a person's baseline alpha rhythm that can shape how P300 is generated and how stable attention stays over the task"
+IAF reflects a person's baseline alpha rhythm that can shape how P300 is generated and how stable attention stays over the task
+
+
+
+
+---
 # Łączenie analizy IAF i P3 w zadaniu go/no-go
 
 Praktyczny schemat dla danych EEG z zadania go/no-go, gdzie IAF oznacza indywidualną częstotliwość alfa.
